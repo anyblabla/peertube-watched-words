@@ -4,20 +4,25 @@ Ce dépôt héberge une liste dynamique de mots surveillés et de grossièretés
 
 ## 📋 Utilisation
 
-Le dépôt principal est géré sur GitHub, et une synchronisation automatique l'envoie vers mon instance Gitea (`gitea.blablalinux.be`). 
+Le dépôt principal est géré sur GitHub, et une synchronisation automatique l'envoie vers mon instance Gitea (`gitea.blablalinux.be`).
 
 Vous pouvez vous abonner à cette liste depuis votre instance PeerTube en utilisant l'URL brute (Raw) de votre choix :
 
 * **Via mon instance Gitea** :
-  > `https://gitea.blablalinux.be/blablalinux/peertube-watched-words/raw/branch/main/watched-words.json`
-  
+* [`https://gitea.blablalinux.be/blablalinux/peertube-watched-words/raw/branch/main/watched-words.json`](https://gitea.blablalinux.be/blablalinux/peertube-watched-words/raw/branch/main/watched-words.json)
+
+
 * **Via GitHub** (le dépôt d'origine) :
-  > `https://raw.githubusercontent.com/anyblabla/peertube-watched-words/main/watched-words.json`
+* [`https://raw.githubusercontent.com/anyblabla/peertube-watched-words/main/watched-words.json`](https://raw.githubusercontent.com/anyblabla/peertube-watched-words/main/watched-words.json)
+
+
 
 1. Rendez-vous dans l'administration de votre instance PeerTube : **Administration > Modération > Mots surveillés > Abonnements**.
 2. Cliquez sur **Ajouter un abonnement**.
 3. Indiquez l'URL brute (Raw) ci-dessus.
 4. Validez. La liste se synchronisera automatiquement de manière périodique.
+
+> **Note** : Après l'ajout ou la modification de l'URL de la liste, la synchronisation avec PeerTube n'est pas instantanée. Il faut patienter un peu le temps que la tâche planifiée interne s'exécute pour que la liste soit mise à jour automatiquement.
 
 ---
 
