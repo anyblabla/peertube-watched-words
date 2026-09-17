@@ -1,0 +1,51 @@
+name: 💬 Proposition de mot
+description: Proposer un mot ou une expression à ajouter à la liste des mots surveillés
+title: "[Proposition] "
+labels: ["proposition", "à valider"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de proposer un ajout à la liste ! Merci de vérifier au préalable que le mot n'est pas déjà présent dans `watched-words.json`.
+
+  - type: input
+    id: mot
+    attributes:
+      label: Mot ou expression proposée
+      description: Le mot exact tel qu'il devrait apparaître dans la liste (minuscules de préférence)
+      placeholder: "ex : motcle"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: categorie
+    attributes:
+      label: Catégorie
+      options:
+        - Grossièreté
+        - Discours de haine
+        - Harcèlement / menace
+        - Contournement (variante orthographique)
+        - Spam / arnaque
+        - Autre
+    validations:
+      required: true
+
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte d'usage réel
+      description: Où avez-vous rencontré ce mot ou cette expression ? (commentaire, titre de vidéo, etc. — un lien n'est pas nécessaire si le contenu est problématique)
+      placeholder: "Décrivez le contexte sans reproduire de contenu inutilement choquant."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Vérifications
+      options:
+        - label: J'ai vérifié que ce mot n'est pas déjà présent dans watched-words.json
+          required: true
+        - label: Ma proposition respecte le CONTRIBUTING.md du dépôt
+          required: true

@@ -1,0 +1,26 @@
+name: Valider la liste de mots
+
+on:
+  pull_request:
+    paths:
+      - "watched-words.json"
+      - "scripts/validate_words.py"
+  push:
+    branches: [main]
+    paths:
+      - "watched-words.json"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Valider watched-words.json
+        run: python scripts/validate_words.py watched-words.json
