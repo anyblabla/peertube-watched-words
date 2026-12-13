@@ -12,34 +12,34 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "batard",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "batarde",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "bâtard",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "bâtarde",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "bouffon",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "bouffonne",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -50,6 +50,11 @@
       "type": "add",
       "word": "branleuse",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "conasse",
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -132,14 +137,14 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "fdp",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "fdp de",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -177,9 +182,9 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "kone",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -187,14 +192,14 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "mrd",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "nique",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -208,18 +213,38 @@
     },
     {
       "type": "add",
+      "word": "nique sa mère",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "nique ta mère",
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
       "type": "add",
+      "word": "nique ta race",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "remove",
       "word": "ntm",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
+      "word": "pauvre con",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "pauvre conne",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "remove",
       "word": "pd",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -227,14 +252,14 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "ptn",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "put1",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -242,19 +267,34 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "pute",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "pute à",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "remove",
+      "word": "putes",
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
-      "word": "putes",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "word": "sac à merde",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "salaud",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "salauds",
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -272,9 +312,9 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "salop",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -293,8 +333,13 @@
     },
     {
       "type": "add",
+      "word": "sous-merde",
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "remove",
       "word": "suce",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -322,14 +367,14 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "tg",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "tocar",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -347,9 +392,14 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "truand",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "va te faire foutre",
+      "createdAt": "2026-12-13T00:00:00Z"
     },
     {
       "type": "add",
@@ -357,9 +407,9 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
-      "type": "add",
+      "type": "remove",
       "word": "zob",
-      "createdAt": "2026-09-17T00:00:00Z"
+      "createdAt": "2026-12-13T00:00:00Z"
     }
   ]
 }
