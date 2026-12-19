@@ -12,6 +12,36 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
+      "type": "add",
+      "word": "abruties",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "abrutis",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "allez vous faire enculer",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "allez vous faire foutre",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "baltringue",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "baltringues",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
       "type": "remove",
       "word": "batard",
       "createdAt": "2026-12-13T00:00:00Z"
@@ -32,6 +62,16 @@
       "createdAt": "2026-12-13T00:00:00Z"
     },
     {
+      "type": "add",
+      "word": "bicot",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "bicots",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
       "type": "remove",
       "word": "bouffon",
       "createdAt": "2026-12-13T00:00:00Z"
@@ -43,13 +83,43 @@
     },
     {
       "type": "add",
+      "word": "bougnoule",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "bougnoules",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "branleur",
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
       "type": "add",
+      "word": "branleurs",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "branleuse",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "branleuses",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "conard",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "conards",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
@@ -93,6 +163,11 @@
     },
     {
       "type": "add",
+      "word": "couillons",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "crétin",
       "createdAt": "2026-09-17T00:00:00Z"
     },
@@ -103,6 +178,31 @@
     },
     {
       "type": "add",
+      "word": "crétines",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "crétins",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "débile mental",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "ducon",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "encule",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "enculé",
       "createdAt": "2026-09-17T00:00:00Z"
     },
@@ -110,6 +210,11 @@
       "type": "add",
       "word": "enculée",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "enculées",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
@@ -128,6 +233,16 @@
     },
     {
       "type": "add",
+      "word": "encules",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "enculés",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "enfoiré",
       "createdAt": "2026-09-17T00:00:00Z"
     },
@@ -135,6 +250,36 @@
       "type": "add",
       "word": "enfoirée",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "enfoirées",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "enfoirés",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "espèce d'enculé",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "espèce de con",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "espèce de conne",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "espèce de merde",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "remove",
@@ -148,13 +293,28 @@
     },
     {
       "type": "add",
+      "word": "ferme ta geule",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "ferme ta gueule",
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
       "type": "add",
+      "word": "fils de chien",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "fils de pute",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "filsdeput",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
@@ -168,8 +328,33 @@
     },
     {
       "type": "add",
+      "word": "fiottes",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "fisdepute",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "glandu",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "glandus",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "gros con",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "gros cons",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
@@ -178,8 +363,18 @@
     },
     {
       "type": "add",
+      "word": "grosses connes",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "imbécile",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "imbéciles",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "remove",
@@ -190,6 +385,16 @@
       "type": "add",
       "word": "koneasse",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "mange merde",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "mange-merde",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "remove",
@@ -252,6 +457,11 @@
       "createdAt": "2026-09-17T00:00:00Z"
     },
     {
+      "type": "add",
+      "word": "pédés",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
       "type": "remove",
       "word": "ptn",
       "createdAt": "2026-12-13T00:00:00Z"
@@ -283,6 +493,11 @@
     },
     {
       "type": "add",
+      "word": "sac à foutre",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "sac à merde",
       "createdAt": "2026-12-13T00:00:00Z"
     },
@@ -308,13 +523,33 @@
     },
     {
       "type": "add",
+      "word": "sale merde",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "sale pute",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "sale race",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "remove",
       "word": "salop",
       "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "salopard",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "salopards",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
@@ -328,6 +563,16 @@
     },
     {
       "type": "add",
+      "word": "saloppe",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "saloppes",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "salops",
       "createdAt": "2026-09-17T00:00:00Z"
     },
@@ -335,6 +580,11 @@
       "type": "add",
       "word": "sous-merde",
       "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "sous-merdes",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "remove",
@@ -348,8 +598,23 @@
     },
     {
       "type": "add",
+      "word": "suceurs",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "suceuse",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "suceuses",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "ta geule",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
@@ -363,8 +628,18 @@
     },
     {
       "type": "add",
+      "word": "tapettes",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "tarlouze",
       "createdAt": "2026-09-17T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "tarlouzes",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "remove",
@@ -383,6 +658,11 @@
     },
     {
       "type": "add",
+      "word": "tocards",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "trou du cul",
       "createdAt": "2026-09-17T00:00:00Z"
     },
@@ -398,8 +678,23 @@
     },
     {
       "type": "add",
+      "word": "va te faire enculer",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
       "word": "va te faire foutre",
       "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "youpin",
+      "createdAt": "2026-12-19T00:00:00Z"
+    },
+    {
+      "type": "add",
+      "word": "youpins",
+      "createdAt": "2026-12-19T00:00:00Z"
     },
     {
       "type": "add",
